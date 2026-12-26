@@ -1,0 +1,10 @@
+.local/
+build/
+__pycache__/
+*.mrs
+*.mmdb
+.DS_Store
+*.log
+.env
+local-build/
+upstream.json

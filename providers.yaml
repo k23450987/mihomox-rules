@@ -1,0 +1,85 @@
+rule-providers:
+  reject:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://github.com/k23450987/mihomox-rules/releases/latest/download/reject.mrs
+    path: ./providers/loyalsoldier/reject.mrs
+    interval: 86400
+  icloud:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://github.com/k23450987/mihomox-rules/releases/latest/download/icloud.mrs
+    path: ./providers/loyalsoldier/icloud.mrs
+    interval: 86400
+  apple:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://github.com/k23450987/mihomox-rules/releases/latest/download/apple.mrs
+    path: ./providers/loyalsoldier/apple.mrs
+    interval: 86400
+  proxy:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://github.com/k23450987/mihomox-rules/releases/latest/download/proxy.mrs
+    path: ./providers/loyalsoldier/proxy.mrs
+    interval: 86400
+  direct:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://github.com/k23450987/mihomox-rules/releases/latest/download/direct.mrs
+    path: ./providers/loyalsoldier/direct.mrs
+    interval: 86400
+  private:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://github.com/k23450987/mihomox-rules/releases/latest/download/private.mrs
+    path: ./providers/loyalsoldier/private.mrs
+    interval: 86400
+  gfw:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://github.com/k23450987/mihomox-rules/releases/latest/download/gfw.mrs
+    path: ./providers/loyalsoldier/gfw.mrs
+    interval: 86400
+  greatfire:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://github.com/k23450987/mihomox-rules/releases/latest/download/greatfire.mrs
+    path: ./providers/loyalsoldier/greatfire.mrs
+    interval: 86400
+  tld-not-cn:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://github.com/k23450987/mihomox-rules/releases/latest/download/tld-not-cn.mrs
+    path: ./providers/loyalsoldier/tld-not-cn.mrs
+    interval: 86400
+  telegramcidr:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: https://github.com/k23450987/mihomox-rules/releases/latest/download/telegramcidr.mrs
+    path: ./providers/loyalsoldier/telegramcidr.mrs
+    interval: 86400
+  cncidr:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: https://github.com/k23450987/mihomox-rules/releases/latest/download/cncidr.mrs
+    path: ./providers/loyalsoldier/cncidr.mrs
+    interval: 86400
+  lancidr:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: https://github.com/k23450987/mihomox-rules/releases/latest/download/lancidr.mrs
+    path: ./providers/loyalsoldier/lancidr.mrs
+    interval: 86400
