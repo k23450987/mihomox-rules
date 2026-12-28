@@ -7,7 +7,7 @@
         "behavior": "domain",
         "sha256": "a47d516880dcf65f51d3b40e6a71c33253e0774bdc4a7ec0a0d0a09a4dd522a2",
         "size": 5424,
-        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612270550/apple.txt"
+        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612272234/apple.txt"
       },
       "sha256": "a84ec588d55d8ca0d3586d604ba33ade82ef7f9951ec12a213d6ff05698d56e4",
       "size": 1634
@@ -18,7 +18,7 @@
         "behavior": "ipcidr",
         "sha256": "451959d162a6f79486b8290a5f8b21a9a257f8c168e6282505b70aaeb9e5f00f",
         "size": 119249,
-        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612270550/cncidr.txt"
+        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612272234/cncidr.txt"
       },
       "sha256": "4eb1cd9f0d95c3fafd0dedf9f4b8b8307b4c4a965d332ad72217f4ad2778c247",
       "size": 24702
@@ -29,7 +29,7 @@
         "behavior": "domain",
         "sha256": "d35d24df5312bd7390976f4e63098ac1579366f722eb914cff41d33b85964829",
         "size": 2224023,
-        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612270550/direct.txt"
+        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612272234/direct.txt"
       },
       "sha256": "6ec61fff2733c667946154fb7ebfa240d411a29462158c0b849d19cf598b885b",
       "size": 516834
@@ -40,7 +40,7 @@
         "behavior": "domain",
         "sha256": "888f63ea53b6fc36ee8157bfe6013179c0bab1dd05c8b86fa98d2c4d9326ff0d",
         "size": 97333,
-        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612270550/gfw.txt"
+        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612272234/gfw.txt"
       },
       "sha256": "4e8a2182454df3ade6070ec721a2ca5c0ccd39b186831f7014e010f30f802dd3",
       "size": 35456
@@ -51,7 +51,7 @@
         "behavior": "domain",
         "sha256": "8c508399c2ebdc3c2259cf52ac85302e555213701b6909d3fcb934fec2d4ba9a",
         "size": 307,
-        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612270550/greatfire.txt"
+        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612272234/greatfire.txt"
       },
       "sha256": "577f2ea77e8a20e20b7edbd983342698823aeb17588ef1a24e4687f0d2029e1c",
       "size": 223
@@ -62,7 +62,7 @@
         "behavior": "domain",
         "sha256": "6e24a2e384bf6f3d4b075d5e91095b3e1a4c6e526c64fb8b8a73c4a31e89b856",
         "size": 1146,
-        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612270550/icloud.txt"
+        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612272234/icloud.txt"
       },
       "sha256": "9e8969cf0dcc46d22120872378c5b91e972e950f10d96247db7d2a072b3bb0d6",
       "size": 575
@@ -73,7 +73,7 @@
         "behavior": "ipcidr",
         "sha256": "a5e833af11e66049c1b1e06dbb47aa3e02df2cea7fcdebf46b59fefb6087525a",
         "size": 532,
-        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612270550/lancidr.txt"
+        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612272234/lancidr.txt"
       },
       "sha256": "65027bee3076ec49024935c0eb9e4b85a447687db384d4b8d2763b6c2566ec1f",
       "size": 236
@@ -84,7 +84,7 @@
         "behavior": "domain",
         "sha256": "f20b46983ebd1e1db63a4ee8296cfda07dcfb1cedb63517396c385c960fff7ac",
         "size": 3543,
-        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612270550/private.txt"
+        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612272234/private.txt"
       },
       "sha256": "df452ab1bfb572f366f00001fa4525f16f137dc670aed2c60af0100dc397d3ec",
       "size": 781
@@ -95,21 +95,21 @@
         "behavior": "domain",
         "sha256": "c62c91fff9614eee1a326edc4d5513c2fd75ee4dce2d8b4b2423705625a73821",
         "size": 607127,
-        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612270550/proxy.txt"
+        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612272234/proxy.txt"
       },
       "sha256": "46dffc3142c9a2bf8a7cc3afdad9896db5281be684f0d279af7c572abf6b8fab",
       "size": 195840
     },
     "reject": {
-      "decoded_lines": 218275,
+      "decoded_lines": 218685,
       "input": {
         "behavior": "domain",
-        "sha256": "7743d2a15465bf58c90d78ceebbcdf11a26ac7b4b519ba143ef333b091a36b7c",
-        "size": 6322210,
-        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612270550/reject.txt"
+        "sha256": "5fa70ed790f1b772822f981fdc393a14a86881d1ba5c7ac43f59e10901c08bf9",
+        "size": 6333393,
+        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612272234/reject.txt"
       },
-      "sha256": "cc212c3d5c97a4aea76ab0e9ebfd9b31698b4177128be7eeb3446a24a93a05d2",
-      "size": 2112534
+      "sha256": "52ad7e729a6b0976077586be997b095a316e57ba04957d43a48a46db95494c15",
+      "size": 2115778
     },
     "telegramcidr": {
       "decoded_lines": 12,
@@ -117,7 +117,7 @@
         "behavior": "ipcidr",
         "sha256": "328fca88c675763111c7f7585ec504e5c21ab9afb7a8ce6df33b7ac01b8a3ee0",
         "size": 274,
-        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612270550/telegramcidr.txt"
+        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612272234/telegramcidr.txt"
       },
       "sha256": "d121af95b9aeca3d8c29b2112d5e6685b2a6716383df8ae31b5fbb3408c527b3",
       "size": 145
@@ -128,12 +128,12 @@
         "behavior": "domain",
         "sha256": "7179c9403d24d2cd597e8046f90b9a21e0c7bd3d49e36465f12fb4c903fbf341",
         "size": 11625,
-        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612270550/tld-not-cn.txt"
+        "url": "https://github.com/Loyalsoldier/clash-rules/releases/download/202612272234/tld-not-cn.txt"
       },
       "sha256": "b5a309817520f4f2b420793869195724ae650689095eab036ad581666f27b730",
       "size": 4453
     }
   },
   "source": "Loyalsoldier/clash-rules",
-  "tag": "202612270550"
+  "tag": "202612272234"
 }
